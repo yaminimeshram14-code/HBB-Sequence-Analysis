@@ -1,0 +1,14 @@
+
+Sequence ID: lcl|NM_000518.5_cds_NP_000509.1_1 [gene=HBB] [db_xref=CCDS:CCDS7753.1] [protein=hemoglobin subunit beta] [protein_id=NP_000509.1] [location=51..494] [gbkey=CDS]
+
+Sequence Length: 444 bases
+
+Base Composition:
+A = 88
+T = 107
+G = 136
+C = 113
+
+Other/ambiguous bases = 0
+
+GC Content = 56.08%
